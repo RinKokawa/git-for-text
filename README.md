@@ -8,9 +8,9 @@
 
 ## 目录
 
-- [[git init]] ： 初始化一个仓库
+- [git init](git%20init.md) ： 初始化一个仓库
 
-- [[git add]] ： 将修改加入暂存区
+- [git add](git%20add.md) ： 将修改加入暂存区
 
 ## 其他
 
